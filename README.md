@@ -37,7 +37,7 @@
   </tr>
 </table>
 
-| งานอื่น | |
+| งานอื่น | รายละเอียด |
 | --- | --- |
 | [housing-price-ml](https://github.com/Deepciony/housing-price-ml) | เทียบ Linear, Polynomial และ Neural Network ทำนายราคาบ้าน |
 | [portfolio](https://github.com/Deepciony/portfolio) | เว็บรวมผลงาน (Next.js) |
@@ -46,7 +46,7 @@
 
 ## งานกลุ่ม
 
-| | |
+| โปรเจกต์ | รายละเอียด |
 | --- | --- |
 | [KU RUN Check-in](https://github.com/Deepciony/KU_RUN) | ลงทะเบียนและเช็คอินกิจกรรมวิ่งของมหาวิทยาลัยเกษตรศาสตร์ (SvelteKit, FastAPI) |
 | [Arena Hub](https://github.com/Deepciony/PJwebT) | จองสนามกีฬาและยืมอุปกรณ์ (React, Express, PostgreSQL) |
