@@ -6,43 +6,16 @@
 
 ## ผลงาน
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Deepciony/sukorn-nonma"><img src="images/sukorn-nonma.jpg" alt="หน้าแรกของร้าน Sukorn Nonma"></a>
-      <h3><a href="https://github.com/Deepciony/sukorn-nonma">Sukorn Nonma</a></h3>
-      ร้านหมูกระทะและชาบูเดลิเวอรี จัดชุดเอง จ่ายด้วย PromptPay QR และติดตามออเดอร์บนแผนที่<br><br>
-      <code>Next.js</code> <code>Prisma</code> <code>PostgreSQL</code> <code>Socket.IO</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Deepciony/bunny-calculator-web"><img src="images/bunny-calculator.jpg" alt="หน้าวาดกราฟของ Bunny Calculator"></a>
-      <h3><a href="https://github.com/Deepciony/bunny-calculator-web">Bunny Calculator</a></h3>
-      เครื่องคิดเลขวิทยาศาสตร์ แปลงหน่วยและสกุลเงิน วาดกราฟ 2D/3D คำนวณที่ <a href="https://github.com/Deepciony/bunny-calculator-api">API</a><br><br>
-      <code>Next.js</code> <code>Java 21</code> <code>Spring Boot</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Deepciony/student-transcript"><img src="images/student-transcript.jpg" alt="หน้าสรุปผลการเรียนของ Student Transcript"></a>
-      <h3><a href="https://github.com/Deepciony/student-transcript">Student Transcript</a></h3>
-      บันทึกรายวิชา คำนวณ GPA และดูสัดส่วนเกรด<br><br>
-      <code>Vue 3</code> <code>Vite</code> <code>json-server</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Deepciony/market-stall-booking"><img src="images/market-stall-booking.jpg" alt="หน้าเลือกแผงของ Market Stall Booking"></a>
-      <h3><a href="https://github.com/Deepciony/market-stall-booking">Market Stall Booking</a></h3>
-      เลือกและจองแผงตลาดจากแผนผัง พร้อมระบบสมาชิก<br><br>
-      <code>Next.js</code> <code>NextAuth</code> <code>Prisma</code>
-    </td>
-  </tr>
-</table>
-
-| งานอื่น | รายละเอียด |
-| --- | --- |
-| [housing-price-ml](https://github.com/Deepciony/housing-price-ml) | เทียบ Linear, Polynomial และ Neural Network ทำนายราคาบ้าน |
-| [portfolio](https://github.com/Deepciony/portfolio) | เว็บรวมผลงาน (Next.js) |
-| [food-menu-site](https://github.com/Deepciony/food-menu-site) | เว็บเมนูร้านอาหารแบบ static |
-| [python-basics](https://github.com/Deepciony/python-basics) | แบบฝึกหัด Python |
+| โปรเจกต์ | รายละเอียด | ใช้ |
+| --- | --- | --- |
+| [Sukorn Nonma](https://github.com/Deepciony/sukorn-nonma) | ร้านหมูกระทะและชาบูเดลิเวอรี จัดชุดเอง จ่ายด้วย PromptPay QR และติดตามออเดอร์บนแผนที่ | Next.js, Prisma, PostgreSQL, Socket.IO |
+| [Bunny Calculator](https://github.com/Deepciony/bunny-calculator-web) ([API](https://github.com/Deepciony/bunny-calculator-api)) | เครื่องคิดเลขวิทยาศาสตร์ แปลงหน่วยและสกุลเงิน วาดกราฟ 2D/3D | Next.js, Java 21, Spring Boot |
+| [Student Transcript](https://github.com/Deepciony/student-transcript) | บันทึกรายวิชา คำนวณ GPA และดูสัดส่วนเกรด | Vue 3, Vite, json-server |
+| [Market Stall Booking](https://github.com/Deepciony/market-stall-booking) | เลือกและจองแผงตลาดจากแผนผัง พร้อมระบบสมาชิก | Next.js, NextAuth, Prisma |
+| [Housing Price ML](https://github.com/Deepciony/housing-price-ml) | เทียบ Linear, Polynomial และ Neural Network ทำนายราคาบ้าน | Python, scikit-learn, TensorFlow |
+| [Portfolio](https://github.com/Deepciony/portfolio) | เว็บรวมผลงาน | Next.js, Tailwind CSS |
+| [Food Menu Site](https://github.com/Deepciony/food-menu-site) | เว็บเมนูร้านอาหารแบบ static | HTML, Bootstrap 5 |
+| [Python Basics](https://github.com/Deepciony/python-basics) | แบบฝึกหัด Python | Python, tkinter |
 
 ## งานกลุ่ม
 
